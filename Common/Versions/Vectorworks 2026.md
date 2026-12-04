@@ -20,23 +20,23 @@ More information can be found here: [Plugin Credentials](../../Common/Tasks/Info
 ## Vectorworks 2026.5
 | | | |
 |---|---|---|
-| [Plant_SetPlantImage](Functions/Plant_SetPlantImage.md)
+| [Plant_SetPlantImage](../../Function%20Reference/Functions/Plant_SetPlantImage.md)
 
 ## Vectorworks 2026.4
 | | | |
 |---|---|---|
-| [IFC_GetExportPhase](Functions/IFC_GetExportPhase.md) | [IFC_GetPhasingStatus](Functions/IFC_GetPhasingStatus.md) 
+| [IFC_GetExportPhase](../../Function%20Reference/Functions/IFC_GetExportPhase.md) | [IFC_GetPhasingStatus](../../Function%20Reference/Functions/IFC_GetPhasingStatus.md) 
 
 ## Vectorworks 2026.2
 | | | |
 |---|---|---|
-| [GetTopPlanVwCutPlane](Functions/GetTopPlanVwCutPlane.md) | [GetTpPlVwCtPlByStyle](Functions/GetTpPlVwCtPlByStyle.md) | [GetUseWallCutPlane](Functions/GetUseWallCutPlane.md) |
-| [GetUseWllCtPlByStyle](Functions/GetUseWllCtPlByStyle.md) | [GetWallCutPlane](Functions/GetWallCutPlane.md) | [GetWallUseDLCutPlane](Functions/GetWallUseDLCutPlane.md) |
-| [SetTopPlanVwCutPlane](Functions/SetTopPlanVwCutPlane.md) | [SetTpPlVwCtPlByStyle](Functions/SetTpPlVwCtPlByStyle.md) | [SetUseWallCutPlane](Functions/SetUseWallCutPlane.md) |
-| [SetUseWllCtPlByStyle](Functions/SetUseWllCtPlByStyle.md) | [SetWallCutPlane](Functions/SetWallCutPlane.md) | [SetWallUseDLCutPlane](Functions/SetWallUseDLCutPlane.md) |
-| [IFC_DMAddCriteriaMap](Functions/IFC_DMAddCriteriaMap.md) 
+| [GetTopPlanVwCutPlane](../../Function%20Reference/Functions/GetTopPlanVwCutPlane.md) | [GetTpPlVwCtPlByStyle](../../Function%20Reference/Functions/GetTpPlVwCtPlByStyle.md) | [GetUseWallCutPlane](../../Function%20Reference/Functions/GetUseWallCutPlane.md) |
+| [GetUseWllCtPlByStyle](../../Function%20Reference/Functions/GetUseWllCtPlByStyle.md) | [GetWallCutPlane](../../Function%20Reference/Functions/GetWallCutPlane.md) | [GetWallUseDLCutPlane](../../Function%20Reference/Functions/GetWallUseDLCutPlane.md) |
+| [SetTopPlanVwCutPlane](../../Function%20Reference/Functions/SetTopPlanVwCutPlane.md) | [SetTpPlVwCtPlByStyle](../../Function%20Reference/Functions/SetTpPlVwCtPlByStyle.md) | [SetUseWallCutPlane](../../Function%20Reference/Functions/SetUseWallCutPlane.md) |
+| [SetUseWllCtPlByStyle](../../Function%20Reference/Functions/SetUseWllCtPlByStyle.md) | [SetWallCutPlane](../../Function%20Reference/Functions/SetWallCutPlane.md) | [SetWallUseDLCutPlane](../../Function%20Reference/Functions/SetWallUseDLCutPlane.md) |
+| [IFC_DMAddCriteriaMap](../../Function%20Reference/Functions/IFC_DMAddCriteriaMap.md) 
 
 ## Vectorworks 2026.1
 | | | |
 |---|---|---|
-| [Plant_VerifyContent](Functions/Plant_VerifyContent.md) | | [IFC_CustPsetFromRec](Functions/IFC_CustPsetFromRec.md)
+| [Plant_VerifyContent](../../Function%20Reference/Functions/Plant_VerifyContent.md) | | [IFC_CustPsetFromRec](../../Function%20Reference/Functions/IFC_CustPsetFromRec.md)
