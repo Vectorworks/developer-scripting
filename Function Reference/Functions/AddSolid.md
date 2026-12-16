@@ -33,6 +33,13 @@ def vs.AddSolid(obj1, obj2):
 |obj2|HANDLE|Handle to source object for add operation.|
 |newSolid|HANDLE|Handle to resultant object from add operation.|
 
+## Remarks
+Solid operations fail if the parametric objects they act on were created by the same script that performs the operation. This happens because the reset of parametric objects is postponed until the script ends, so the objects aren't fully generated when the solid operation runs.
+
+Workarounds:
+1. Split the work into two separate scripts. The first creates the parametric objects, and the second performs the solid operation.
+2. Call [`SetObjectVariableBoolean`](SetObjectVariableBoolean.md)`(H, 1167, TRUE);` on the parametric object's handle (`H`) right after creating it. This forces an immediate reset.
+
 ## Examples
 [BeginXtrd](examples/BeginXtrd.md)
 

@@ -41,6 +41,12 @@ Everything cuts the backmost object, which will be the 1st retrived using [FIn3D
 
 A solid subtraction has object type 84 and subtype 516. Mind, also other objects have type 84, such as Generic Solids (eventually generated using [ExtrudeAlongPath](ExtrudeAlongPath.md))
 
+Solid operations fail if the parametric objects they act on were created by the same script that performs the operation. This happens because the reset of parametric objects is postponed until the script ends, so the objects aren't fully generated when the solid operation runs.
+
+Workarounds:
+1. Split the work into two separate scripts. The first creates the parametric objects, and the second performs the solid operation.
+2. Call [`SetObjectVariableBoolean`](SetObjectVariableBoolean.md)`(H, 1167, TRUE);` on the parametric object's handle (`H`) right after creating it. This forces an immediate reset.
+
 ## Examples
 ```pascal
 	ClosePoly;
